@@ -1,0 +1,18 @@
+---
+import { BOOKING_URL } from '../const';
+
+interface Props {
+  label?: string;
+  size?: 'md' | 'sm';
+}
+
+const { label = 'Agendar Guardian Discovery', size = 'md' } = Astro.props;
+---
+
+<a
+  href={BOOKING_URL}
+  target="_blank"
+  rel="noopener"
+  class={`btn btn--primary ${size === 'sm' ? 'btn--sm' : ''}`}
+  >{label}</a
+>

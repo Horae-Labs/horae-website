@@ -1,0 +1,153 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { EMAIL } from '../const';
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidad y Cookies — Guardian</title>
+    <meta
+      name="description"
+      content="Política de privacidad y cookies de Guardian, empresa de infraestructura para sistemas autónomos. Información sobre el tratamiento de datos personales conforme al RGPD."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:title" content="Política de Privacidad y Cookies — Guardian" />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <Header />
+    <main class="legal">
+      <p class="eyebrow">Legal</p>
+      <h1>Política de Privacidad y Cookies</h1>
+      <p class="legal__updated">Última actualización: agosto de 2026</p>
+
+      <h2>1. Responsable del tratamiento</h2>
+      <p>
+        El responsable del tratamiento de los datos personales recogidos a través de este sitio web es
+        Horae Labs, empresa de infraestructura para sistemas autónomos, con NIF 48014120X y domicilio en
+        Carrer de les Roquetes 83, Tarragona.
+      </p>
+      <p>
+        Para cualquier cuestión relativa a la protección de datos personales, puedes contactar con
+        nosotros en <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
+      </p>
+
+      <h2>2. ¿Qué datos tratamos?</h2>
+      <p>En este sitio web tratamos únicamente los datos que nos facilitas de forma voluntaria:</p>
+      <ul>
+        <li><strong>Datos de contacto:</strong> nombre, empresa, dirección de correo electrónico y, en su caso, número de teléfono, cuando nos escribes o solicitas una reunión.</li>
+        <li><strong>Datos de navegación:</strong> datos técnicos generados por tu navegador (dirección IP anonimizada, tipo de navegador, idioma, páginas visitadas).</li>
+      </ul>
+      <p>
+        No tratamos categorías especiales de datos, ni recopilamos datos de menores de edad.
+      </p>
+
+      <h2>3. Finalidad y base jurídica del tratamiento</h2>
+      <p>Tratamos tus datos personales con las siguientes finalidades y bases jurídicas:</p>
+      <ul>
+        <li>
+          <strong>Atender solicitudes de contacto y de triaje técnico:</strong> responder a las
+          consultas que nos remitas y gestionar la reunión de evaluación técnica de viabilidad
+          solicitada. Base jurídica: tu consentimiento (art. 6.1.a RGPD) y la adopción de medidas
+          precontractuales (art. 6.1.b RGPD).
+        </li>
+        <li>
+          <strong>Gestionar la relación comercial:</strong> elaborar propuestas, presupuestos y
+          prestar los servicios contratados. Base jurídica: ejecución del contrato (art. 6.1.b RGPD).
+        </li>
+        <li>
+          <strong>Cumplir obligaciones legales:</strong> en particular, obligaciones fiscales y
+          contables. Base jurídica: cumplimiento de una obligación legal (art. 6.1.c RGPD).
+        </li>
+        <li>
+          <strong>Mejorar la experiencia de navegación:</strong> mediante cookies, tal y como se
+          describe en la sección 7. Base jurídica: tu consentimiento (art. 6.1.a RGPD).
+        </li>
+      </ul>
+
+      <h2>4. ¿Con quién compartimos tus datos?</h2>
+      <p>
+        No cedemos tus datos personales a terceros, salvo que exista obligación legal o sea necesario
+        para la prestación del servicio. Entre los encargados de tratamiento que pueden acceder a tus
+        datos en calidad de proveedores se incluyen:
+      </p>
+      <ul>
+        <li>Proveedores de alojamiento web y de correo electrónico.</li>
+        <li>Plataformas de programación de reuniones (por ejemplo, Calendly), cuya política de privacidad es independiente de la nuestra.</li>
+      </ul>
+      <p>
+        En todos los casos, el acceso se realiza bajo acuerdos de encargo de tratamiento que garantizan
+        la confidencialidad y la seguridad de los datos. No realizamos transferencias internacionales
+        de datos salvo a proveedores establecidos en terceros países con garantías adecuadas (decisiones
+        de adecuación o cláusulas contractuales tipo de la Comisión Europea).
+      </p>
+
+      <h2>5. Conservación de los datos</h2>
+      <p>
+        Conservamos tus datos únicamente durante el tiempo necesario para cumplir la finalidad para la
+        que fueron recogidos. Los datos relativos a la relación comercial se conservan mientras exista
+        relación contractual y, después, durante los plazos de prescripción legal aplicables (en
+        particular, los de carácter fiscal y contable). Las solicitudes de contacto se eliminan una vez
+        atendidas, salvo que deriven en una relación comercial.
+      </p>
+
+      <h2>6. Tus derechos</h2>
+      <p>Puedes ejercer, en cualquier momento, los siguientes derechos ante Guardian:</p>
+      <ul>
+        <li><strong>Acceso:</strong> saber qué datos tratamos y cómo.</li>
+        <li><strong>Rectificación:</strong> solicitar la corrección de datos inexactos.</li>
+        <li><strong>Supresión:</strong> solicitar la eliminación de tus datos cuando ya no sean necesarios.</li>
+        <li><strong>Limitación del tratamiento:</strong> en los supuestos previstos por la normativa.</li>
+        <li><strong>Oposición:</strong> oponerte a determinados tratamientos.</li>
+        <li><strong>Portabilidad:</strong> recibir tus datos en un formato estructurado.</li>
+      </ul>
+      <p>
+        Para ejercer estos derechos, escríbenos a <a href={`mailto:${EMAIL}`}>{EMAIL}</a> indicando el
+        derecho que deseas ejercer. También tienes derecho a presentar una reclamación ante la Agencia
+        Española de Protección de Datos (AEPD) en <a href="https://www.aepd.es" rel="noopener" target="_blank">www.aepd.es</a>.
+      </p>
+
+      <h2>7. Política de Cookies</h2>
+      <p>
+        Las cookies son pequeños archivos que se almacenan en tu dispositivo al visitar un sitio web.
+        Este sitio web utiliza únicamente cookies técnicas, necesarias para el correcto funcionamiento
+        del sitio. No utilizamos cookies publicitarias ni de terceros con fines de rastreo.
+      </p>
+      <p>Las cookies que podemos utilizar son:</p>
+      <ul>
+        <li><strong>Cookies técnicas:</strong> imprescindibles para que el sitio funcione (por ejemplo, para recordar tu consentimiento). No requieren tu consentimiento expreso.</li>
+        <li><strong>Cookies analíticas propias o de terceros:</strong> solo si en el futuro se instalan, se te informará previamente y se recabará tu consentimiento antes de su activación.</li>
+      </ul>
+      <p>
+        Si reservas una reunión a través de la plataforma de programación externa enlazada desde este
+        sitio, se aplicará la política de cookies de dicha plataforma, que es independiente de la
+        nuestra.
+      </p>
+      <p>
+        Puedes configurar o desactivar las cookies en cualquier momento desde la configuración de tu
+        navegador (Chrome, Firefox, Safari o Edge). Si las desactivas, el sitio seguirá funcionando,
+        aunque algunas funciones opcionales podrían verse afectadas.
+      </p>
+
+      <h2>8. Seguridad</h2>
+      <p>
+        Aplicamos medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad
+        adecuado al riesgo, incluida la confidencialidad, la integridad y la disponibilidad de los
+        datos. Como empresa de infraestructura para sistemas autónomos, aplicamos a nuestros propios
+        datos los mismos estándares de gobernanza y auditoría que a los de nuestros clientes.
+      </p>
+
+      <h2>9. Modificaciones</h2>
+      <p>
+        Podemos actualizar esta política para adaptarla a cambios legislativos, jurisprudenciales o
+        técnicos. La versión vigente será la publicada en esta página, con su fecha de actualización.
+      </p>
+    </main>
+    <Footer />
+  </body>
+</html>
