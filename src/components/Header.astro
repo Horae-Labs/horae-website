@@ -4,16 +4,17 @@ import CTAButton from './CTAButton.astro';
 
 <header class="header">
   <div class="container header__inner">
-    <a class="brand" href="#">
-      <img src="/favicon.svg" alt="" width="30" height="30" />
-      Horae Labs
+    <a class="brand" href="/" aria-label="Horae Labs">
+      <span class="brand__dot" aria-hidden="true"></span>
+      <span>HORAE <strong>LABS</strong></span>
     </a>
     <nav class="nav" aria-label="Principal">
-      <a href="#problema">Problema</a>
-      <a href="#solucion">Solución</a>
-      <a href="#retorno">Retorno</a>
-      <a href="#metodo">Método</a>
+      <a href="/#problema">Problema</a>
+      <a href="/#caso">Caso</a>
+      <a href="/#como-funciona">Cómo funciona</a>
+      <a href="/#precio">Precio</a>
+      <a href="/#metodo">Método</a>
     </nav>
-    <CTAButton size="sm" label="Discovery Call" />
+    <CTAButton size="sm" label="Agenda 15 min" />
   </div>
 </header>

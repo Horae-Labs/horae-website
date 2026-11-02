@@ -1,102 +1,97 @@
-### [SECCIÓN 1: EL HÉROE (Above the Fold)]
-*(Esta es la primera pantalla. Tiene que leerse en 5 segundos. Arriba a la izquierda, vuestro logo "GUARDIAN" en texto limpio).*
+# Copy web horaelabs.com (v2)
 
-**Etiqueta superior (pequeña):** 
-Engineering AI Infrastructure for Business Operations
+Borrador del 01/11/2026. La estructura es la misma que ahora (Problema · Solución · Retorno · Método · CTA), pero con un bloque nuevo, **Caso**, que usa ElektroSol como prueba. Sin jerga: fuera "fricción", "infraestructura de sistemas autónomos", "Guardian" y "Síndrome del Teclado Humano".
 
-**Titular principal (H1):**
-Las empresas no compran IA. 
-Compran la eliminación de fricciones.
+## Antes de publicar: cuatro cosas a revisar
 
-**Subtítulo (H2):**
-Desplegamos infraestructura de sistemas autónomos para empresas medianas. Elimina el trabajo administrativo manual, conecta tus procesos al ERP y escala tu facturación sin inflar tu plantilla de personal.
-
-**Botón Principal (CTA):**
-[ Solicitar Triaje Técnico (15 min) ] *(Enlaza a vuestro Calendly)*
-
-**Prueba Social (Debajo del botón, texto sutil):**
-*Diseñado para empresas de servicios, industria y operaciones con facturación de 2M€ a 50M€.*
+1. **"Menos de 4 meses de amortización media".** Ahora mismo no hay ningún cliente en producción, así que no existe una media que dar. Además, con 0 € de setup no hay nada que amortizar. Lo sustituyo por la cifra real del caso (horas identificadas frente a la cuota).
+2. **"0 % riesgo de fuga de datos".** Ningún sistema tiene riesgo cero, y un cliente técnico o un abogado lo va a preguntar. Lo cambio por compromisos concretos que sí podemos cumplir.
+3. **Cifras del caso como "identificadas", no "ahorradas".** Es la misma lógica que en LinkedIn: la Fase 1 aún no está en producción. Cuando lleve 1–2 meses en marcha, se actualizan a datos reales.
+4. **Cliente anónimo.** "Instaladora fotovoltaica" hasta que esté firmada la cláusula de caso de éxito. Si Juanjo da el OK, ponemos nombre y logo, que convierte bastante más.
 
 ---
 
-### [SECCIÓN 2: EL PROBLEMA (La Agitación)]
-*(Fondo un poco más claro u oscuro para hacer contraste. Aquí atacamos el dolor)*
+## Navegación
 
-**Titular:**
-El Síndrome del Teclado Humano.
+Problema · Caso · Cómo funciona · Precio · Método · **[Agenda 15 min]**
 
-**Párrafo:**
-Tu empresa tiene un ERP robusto y un equipo de profesionales brillante. Sin embargo, a día de hoy, vuestro personal mejor pagado sigue actuando como "puentes humanos": descargando PDFs, leyendo cientos de correos, buscando contratos y tecleando datos manualmente de un programa a otro.
+## Hero
 
-**Bullet points del problema (con iconos de X roja):**
-*   **❌ Fuga de Margen:** Pagar salarios para copiar y pegar datos en lugar de generar ventas o atención al cliente.
-*   **❌ Cuellos de Botella:** Técnicos parados o cobros retrasados porque la administración no da abasto.
-*   **❌ Cajas Negras Tecnológicas:** Automatizaciones rígidas que se rompen en cuanto un proveedor envía una factura en un formato diferente.
+**Tu equipo pasa horas copiando datos de un programa a otro. Eso se puede automatizar.**
 
----
+Conectamos tu correo, tus formularios y tus programas de gestión para que la información viaje sola. Tu equipo deja de teclear y se dedica a lo que factura.
 
-### [SECCIÓN 3: LA SOLUCIÓN GUARDIAN (Arquitectura y Control)]
-*(Aquí podéis poner un pantallazo bonito del diagrama de Excalidraw que hicimos para el vídeo).*
+**[Agenda una llamada de 15 min]**
+*Más de 60 h/mes de trabajo manual identificadas en nuestro último cliente.*
 
-**Titular:**
-No vendemos "scripts" de automatización. 
-Construimos Sistemas Operativos.
+## Problema
 
-**Párrafo:**
-Guardian no es una agencia de IA ni vendemos chatbots. Somos ingenieros de operaciones. Instalamos una capa de infraestructura invisible que conecta tu bandeja de entrada directamente con tu software de gestión (SAP, Sage, Holded, Navision), procesando los datos mediante motores cognitivos.
+### Personas haciendo de puente entre programas
 
-**Tres columnas (Los 3 pilares de vuestro Memo):**
+En la mayoría de empresas de servicios técnicos hay alguien que se pasa el día leyendo correos, abriendo PDFs y pasando datos a mano al ERP, al CRM o a una hoja de cálculo. Nadie lo contrató para eso, pero acaba siendo una parte enorme de su trabajo.
 
-*   **⚙️ 1. Extracción Inteligente (Sin plantillas)**
-    Nuestra infraestructura lee albaranes, partes de trabajo o correos complejos sin importar el formato, el idioma o si están desordenados, extrayendo el dato exacto que tu ERP necesita.
-*   **🔒 2. Human Approval (Tú tienes el control)**
-    La máquina no ejecuta decisiones críticas a ciegas. Preparamos el trabajo para que tu equipo solo tenga que hacer clic en "Aprobar" desde su pantalla o móvil. Máxima velocidad, cero riesgo.
-*   **🔌 3. Vendor Agnostic (Cero Migraciones)**
-    No tienes que cambiar de software. Nos conectamos a los programas que ya usas hoy (incluso en servidores locales). Si la tecnología de IA cambia mañana, nosotros actualizamos el motor en remoto; tu empresa nunca se queda obsoleta.
+- **Horas que se van en copiar y pegar.** Pagas a perfiles cualificados por un trabajo que no aporta valor.
+- **Cosas que se quedan por el camino.** Un presupuesto sin seguimiento, una alarma que nadie mira, un lead que se contesta tarde.
+- **Crecer obliga a contratar.** Si sube el volumen, sube el trabajo manual, y la única salida es meter más gente.
 
----
+## Caso
 
-### [SECCIÓN 4: EL RETORNO (El ROI Ledger)]
-*(Esta sección es pura matemática de negocios. Hablamos el idioma del CEO).*
+### Instaladora fotovoltaica: más de 60 horas al mes identificadas
 
-**Titular:**
-No cobramos por innovación. Cobramos por el Payback.
+Revisamos con su equipo de mantenimiento y de ventas tres tareas del día a día:
 
-**Párrafo:**
-Un proyecto tecnológico solo tiene sentido si devuelve más euros de los que cuesta en el mismo año fiscal. No vendemos "proyectos a medida" sin fin; vendemos meses de retorno de inversión.
+| Tarea | Horas/mes |
+|---|---|
+| Seguimiento de presupuestos de mantenimiento por correo | 11 h |
+| Lectura y reparto de alarmas de inversores | 22 h |
+| Alta manual de leads cualificados | 30 h |
+| **Total** | **63 h/mes ≈ 13.600 €/año** |
 
-**Métricas destacadas (Grandes y visuales):**
-*   **< 6 Meses** -> Tiempo medio de amortización (Payback) del sistema.
-*   **0%** -> Riesgo de "Fuga de Datos" (Arquitectura Enterprise y RGPD estricto).
-*   **100%** -> Trazabilidad operativa (Registro de auditoría de cada decisión del sistema).
+Son semana y media de una persona cada mes. Ahora las estamos automatizando: el lead entra y aparece asignado al comercial, la alarma salta y se crea la incidencia para el técnico, y el presupuesto queda registrado y avisa si el cliente no responde.
 
----
+*Cifras medidas con el equipo del cliente durante la auditoría inicial. El cliente se mantiene en anonimato por confidencialidad.*
 
-### [SECCIÓN 5: CÓMO TRABAJAMOS (El Framework)]
-*(Para demostrar que tenéis un proceso maduro, no que improvisáis).*
+## Cómo funciona
 
-**Titular:**
-Ingeniería pura, en 3 pasos.
+### Trabajamos por detrás de los programas que ya usas
 
-1.  **Auditoría de Fricción (Discovery):** Nos sentamos con tu equipo (física o virtualmente) para mapear vuestro cuello de botella, medir las horas perdidas y generar el *Guardian Opportunity Report*.
-2.  **Despliegue Silencioso:** Construimos los conectores hacia tu ERP y desplegamos el sistema en paralelo sin interrumpir a tus empleados.
-3.  **Gobernanza y Retorno:** Mantenemos la infraestructura viva, actualizamos los modelos de IA y garantizamos que el sistema genere el retorno calculado.
+- **Lee lo que hoy lee una persona.** Correos, PDFs, formularios y alertas, sea cual sea el formato.
+- **Tú das el OK.** En lo importante, el sistema prepara la acción y alguien de tu equipo la aprueba con un clic. Nada crítico se ejecuta solo.
+- **Sin cambiar de software.** Nos conectamos a lo que tienes (Holded, Sage, SAP, Navision, Trello, Gmail…), también si está en un servidor propio.
 
----
+## Precio
 
-### [SECCIÓN 6: CIERRE FINAL (El Filtro)]
+### Sin coste de arranque. Una cuota mensual fija.
 
-**Titular:**
-¿Listos para escalar sin fricción operativa?
+- **0 € de implantación.** Asumimos nosotros el desarrollo.
+- **Cuota mensual fija**, que no sube aunque crezca tu volumen.
+- En el caso de la instaladora, el tiempo identificado vale más del doble de la cuota.
 
-**Párrafo:**
-No trabajamos con cientos de clientes, solo aceptamos proyectos donde podemos garantizar un ROI claro. Si vuestra empresa factura más de 2M€ y sentís que el volumen de trabajo administrativo está frenando vuestro crecimiento, hablemos.
+**Tus datos:** se quedan en tu infraestructura o en servidores en la UE, con acceso limitado y un registro de cada acción que hace el sistema. Cumplimos el RGPD.
 
-**Botón Principal (CTA gigante):**
-[ Agendar Triaje Técnico (15 min) ]
+## Método
 
-**Debajo del botón:**
-*Evaluación técnica de viabilidad. Sin compromisos comerciales.*
+### Tres pasos
+
+1. **Auditoría (gratis).** Revisamos contigo dónde se van las horas y te damos un informe con horas y euros por tarea.
+2. **Puesta en marcha en paralelo.** El sistema funciona junto a tu equipo sin tocar nada hasta que comprobamos que acierta.
+3. **Mantenimiento y seguimiento.** Lo mantenemos y medimos cada mes las horas que de verdad se recuperan.
+
+## CTA final
+
+### ¿Cuántas horas se van en tu empresa?
+
+En 15 minutos te decimos qué tareas se pueden automatizar y una estimación de horas. Sin compromiso.
+
+**[Agenda una llamada de 15 min]**
+
+Trabajamos con pocas empresas a la vez para poder implicarnos de verdad.
 
 ---
-*(Footer mínimo: Logo Guardian | Contacto | Política de Privacidad y Cookies - Súper importante en Europa).*
+
+## Notas
+
+- **"Más del doble de la cuota"**: 1.134 €/mes identificados frente a 500 €/mes de cuota da 2,3x. No pongo los 500 € en la web; si prefieres mostrar el precio, se puede añadir.
+- **Filtro de ">2 M€ de facturación"**: lo he quitado del CTA porque espanta a empresas buenas que no saben su cifra exacta o están cerca. Si quieres mantener el filtro, mejor "equipos de más de 15–20 personas".
+- **Público**: la web sigue siendo genérica (servicios técnicos), pero el caso habla a instaladoras y O&M. Si vas a prospectar sobre todo en fotovoltaica, se puede hacer más específica.
+- Botones: mantener el enlace actual de Calendly (calendly.com/horaelabs/discovery-call).
