@@ -1,5 +1,11 @@
 ---
 import CTAButton from './CTAButton.astro';
+
+interface Props {
+  minimal?: boolean;
+}
+
+const { minimal = false } = Astro.props;
 ---
 
 <header class="header">
@@ -8,13 +14,19 @@ import CTAButton from './CTAButton.astro';
       <span class="brand__dot" aria-hidden="true"></span>
       <span>HORAE <strong>LABS</strong></span>
     </a>
-    <nav class="nav" aria-label="Principal">
-      <a href="/#problema">Problema</a>
-      <a href="/#caso">Caso</a>
-      <a href="/#como-funciona">Cómo funciona</a>
-      <a href="/#precio">Precio</a>
-      <a href="/#metodo">Método</a>
-    </nav>
-    <CTAButton size="sm" label="Agenda 15 min" />
+    {
+      !minimal && (
+        <>
+          <nav class="nav" aria-label="Principal">
+            <a href="/#problema">Problema</a>
+            <a href="/#caso">Caso</a>
+            <a href="/#como-funciona">Cómo funciona</a>
+            <a href="/#precio">Precio</a>
+            <a href="/#metodo">Método</a>
+          </nav>
+          <CTAButton size="sm" label="Agenda 15 min" />
+        </>
+      )
+    }
   </div>
 </header>

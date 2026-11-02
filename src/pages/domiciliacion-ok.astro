@@ -1,0 +1,65 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { EMAIL } from '../const';
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Domiciliación configurada — Horae Labs</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <Header minimal />
+    <main>
+      <section class="hero section--dark grid-bg confirm">
+        <div class="container">
+          <div class="confirm__check" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+          </div>
+
+          <h1>Domiciliación configurada</h1>
+
+          <div class="accent-bar"></div>
+
+          <p class="lead">
+            Gracias, hemos recibido correctamente sus datos bancarios y la autorización de domiciliación
+            SEPA.
+          </p>
+          <p class="lead">
+            <strong>Todavía no se ha realizado ningún cargo.</strong> El primer cobro se hará el día del inicio del
+            servicio, que acordaremos previamente. A partir de entonces se cobrará cada mes en la misma fecha.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--light">
+        <div class="container confirm__body">
+          <p class="eyebrow">Qué esperar</p>
+
+          <ul class="checklist">
+            <li><span>Recibirán por email una copia del mandato SEPA para sus registros.</span></li>
+            <li><span>Antes de cada cargo se les enviará un aviso con el importe y la fecha.</span></li>
+            <li><span>El cargo aparecerá en su banco como <strong>HORAE LABS</strong>.</span></li>
+            <li><span>Tendrán la factura de cada mes en su email.</span></li>
+          </ul>
+
+          <p class="callout">
+            ¿Algún error en los datos o alguna pregunta? Escríbenos a
+            <a href={`mailto:soporte@horaelabs.com`}>soporte@horaelabs.com</a> y lo resolvemos.
+          </p>
+
+          <a class="btn btn--primary" href="/">Volver a Horae Labs</a>
+        </div>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

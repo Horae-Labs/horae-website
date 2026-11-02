@@ -558,6 +558,88 @@ h3 {
   color: var(--on-dark-dim);
 }
 
+/* ---------- Confirmation pages ---------- */
+
+.confirm h1 {
+  max-width: 20ch;
+}
+
+.confirm .lead {
+  margin-bottom: 16px;
+}
+
+.confirm .lead:last-child {
+  margin-bottom: 0;
+}
+
+.confirm__check {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--white);
+  margin-bottom: 32px;
+}
+
+.confirm__check svg {
+  width: 28px;
+  height: 28px;
+}
+
+.confirm__body > .checklist,
+.confirm__body > .callout {
+  max-width: 820px;
+}
+
+.checklist {
+  list-style: none;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px 28px;
+  margin-bottom: 32px;
+}
+
+.checklist li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding-block: 18px;
+  font-size: 16px;
+  color: var(--slate);
+  border-top: 1px solid var(--line);
+}
+
+.checklist li:first-child {
+  border-top: none;
+}
+
+.checklist li::before {
+  content: '✓';
+  flex-shrink: 0;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.checklist strong {
+  color: var(--ink);
+}
+
+.confirm__body .callout {
+  margin-bottom: 40px;
+}
+
+.callout a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.callout a:hover {
+  color: var(--accent-bright);
+}
+
 /* ---------- Legal ---------- */
 
 .legal {
