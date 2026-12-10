@@ -1,0 +1,71 @@
+---
+const sectors = [
+  {
+    id: 'instaladoras',
+    title: 'Instaladoras fotovoltaicas y de mantenimiento',
+    tasks: [
+      'Preparar cada presupuesto a partir de la factura de luz.',
+      'Tramitar legalizaciones, boletines y certificados de cada instalación.',
+      'Revisar las alarmas de inversores y preparar los informes de mantenimiento.',
+    ],
+  },
+  {
+    id: 'servicios-tecnicos',
+    title: 'Servicios técnicos: climatización, ascensores, electricidad y contra incendios',
+    tasks: [
+      'Convertir cada aviso de avería en un parte de trabajo.',
+      'Preparar presupuestos de reparación y hacer su seguimiento.',
+      'Redactar certificados e informes de las revisiones periódicas.',
+    ],
+  },
+  {
+    id: 'industria',
+    title: 'Industria y fabricación',
+    tasks: [
+      'Pasar al ERP los pedidos que llegan por correo o en PDF.',
+      'Cotejar albaranes con facturas de proveedor.',
+      'Preparar ofertas a partir de la petición del cliente.',
+    ],
+  },
+  {
+    id: 'construccion',
+    title: 'Construcción e ingenierías',
+    tasks: [
+      'Comparar ofertas de proveedores partida a partida.',
+      'Preparar las certificaciones de obra de cada mes.',
+      'Reunir y controlar la documentación de obra y de subcontratas.',
+    ],
+  },
+];
+---
+
+<section class="section section--light" id="sectores">
+  <div class="container">
+    <p class="eyebrow">02 · Sectores</p>
+    <h2>Lo que solemos ver en empresas como la tuya.</h2>
+    <p class="lead">
+      Trabajamos con empresas de 10 a 200 personas en las que alguien pasa datos a mano de un correo
+      o un PDF a otro programa. Estas son las tareas que más horas se comen en cada sector.
+    </p>
+
+    <div class="card-grid card-grid--2">
+      {
+        sectors.map((s) => (
+          <article class="card sector" id={s.id}>
+            <h3>{s.title}</h3>
+            <ul class="sector__tasks">
+              {s.tasks.map((t) => (
+                <li>{t}</li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+
+    <p class="callout">
+      ¿Tu sector no está? Si alguien de tu equipo pasa datos a mano de un correo o un PDF a otro
+      programa, seguramente también aplica.
+    </p>
+  </div>
+</section>
