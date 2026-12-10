@@ -763,3 +763,55 @@ h3 {
     padding: 24px;
   }
 }
+
+/* ---------- Sectores ---------- */
+
+.card-grid--2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.sector__tasks {
+  margin: 12px 0 0;
+  padding-left: 18px;
+}
+
+.sector__tasks li {
+  margin-bottom: 8px;
+  color: var(--slate);
+}
+
+.sector {
+  scroll-margin-top: 96px;
+}
+
+/* ---------- FAQ ---------- */
+
+.faq {
+  margin-top: 40px;
+  max-width: 820px;
+}
+
+.faq__item {
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0;
+}
+
+.faq__item summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.faq__item p {
+  margin: 12px 0 0;
+}
+
+@media (max-width: 900px) {
+  .card-grid--2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+#sectores .callout {
+  margin-top: 32px;
+}

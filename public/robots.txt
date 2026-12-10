@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /domiciliacion-ok
+
+Sitemap: https://www.horaelabs.com/sitemap.xml
